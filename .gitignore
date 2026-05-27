@@ -1,0 +1,27 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Local book projects and copyrighted/generated material
+book/
+work/
+output/
+logs/
+.skills-data/
+*.epub
+*.mobi
+*.azw3
+*.pdf
+*.docx
+*.html
+*.xhtml
+*.jsonl
+
+# Local nested extractor copies
+其他/
+章节/
+

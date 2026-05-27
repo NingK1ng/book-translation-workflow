@@ -1,0 +1,6 @@
+interface:
+  display_name: "Book Translation Workflow"
+  short_description: "Manual chapter-by-chapter book translation"
+  default_prompt: "Use $book-translation-workflow to run a manual chapter-by-chapter EPUB or PDF book translation project."
+policy:
+  allow_implicit_invocation: true

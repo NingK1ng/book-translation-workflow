@@ -1,0 +1,30 @@
+critical_terms:
+  consciousness:
+    zh_allowed: ["意识"]
+  sentience:
+    zh_allowed: ["感知能力", "主观感受能力"]
+  intelligence:
+    zh_allowed: ["智能"]
+  awareness:
+    zh_allowed: ["觉察", "意识到"]
+  sign:
+    zh_allowed: ["符号", "记号"]
+  signal:
+    zh_allowed: ["信号"]
+  symbol:
+    zh_allowed: ["符号", "象征符号"]
+  language:
+    zh_allowed: ["语言"]
+  octopus:
+    zh_allowed: ["章鱼"]
+  cephalopod:
+    zh_allowed: ["头足类"]
+  arm:
+    zh_allowed: ["腕", "腕足"]
+    forbidden: ["触手"]
+  tentacle:
+    zh_allowed: ["触手"]
+  chromatophore:
+    zh_allowed: ["色素胞"]
+  distributed nervous system:
+    zh_allowed: ["分布式神经系统"]
